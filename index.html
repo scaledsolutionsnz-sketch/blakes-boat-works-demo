@@ -9,8 +9,8 @@
 <meta property="og:title" content="Blakes Boat Works | Boat Servicing &amp; Repairs, Christchurch">
 <meta property="og:description" content="Servicing, repairs and antifoul for Canterbury boats — from a Christchurch yard. Call Blake for a quote.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1541777594744-addc2de9d110?auto=format&fit=crop&w=1200&q=70">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230e2233'/%3E%3Cpath d='M20 62 h60 l-10 16 a30 30 0 0 1-40 0z' fill='%23d29441'/%3E%3Crect x='47' y='16' width='6' height='42' fill='%23d29441'/%3E%3Cpath d='M53 20 q26 8 0 26z' fill='%23f2f0ea'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://blakes-boat-works-demo.vercel.app/img/boat.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230e2233'/%3E%3Cpath d='M20 62 h60 l-10 16 a30 30 0 0 1-40 0z' fill='%231f6fe0'/%3E%3Crect x='47' y='16' width='6' height='42' fill='%231f6fe0'/%3E%3Cpath d='M53 20 q26 8 0 26z' fill='%23f2f0ea'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
 :root{
   --navy:#0e2233; --navy-2:#14324a; --ink:#182530;
   --bone:#f6f3ec; --sand:#ece5d8; --paper:#fbfaf6;
-  --brass:#d29441; --brass-dk:#b97d2c;
+  --brass:#1f6fe0; --brass-dk:#1450b8;
   --text:#26313a; --muted:#5c6b76; --line:rgba(20,50,74,.14);
   --radius:14px; --maxw:1180px;
   --shadow:0 18px 46px -26px rgba(14,34,51,.5);
@@ -40,7 +40,7 @@ section{position:relative}
 .bg-navy h2,.bg-navy h3{color:#fff}
 .btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:16px;padding:15px 26px;border-radius:999px;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;min-height:52px;border:2px solid transparent;line-height:1}
 .btn svg{width:19px;height:19px;flex:none}
-.btn-primary{background:var(--brass);color:#22160a;box-shadow:0 12px 26px -12px rgba(210,148,65,.75)}
+.btn-primary{background:var(--brass);color:#ffffff;box-shadow:0 12px 26px -12px rgba(31,111,224,.75)}
 .btn-primary:hover{transform:translateY(-2px);background:var(--brass-dk)}
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
 .btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
@@ -48,7 +48,7 @@ section{position:relative}
 .btn-dark:hover{background:var(--navy-2);transform:translateY(-2px)}
 .btn-outline{background:transparent;color:var(--navy);border-color:var(--navy)}
 .btn-outline:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
-.icon-badge{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(210,148,65,.14);color:var(--brass-dk);flex:none}
+.icon-badge{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(31,111,224,.14);color:var(--brass-dk);flex:none}
 .icon-badge svg{width:24px;height:24px}
 
 /* intro overlay */
@@ -69,11 +69,17 @@ header.nav.solid{background:rgba(14,34,51,.94);backdrop-filter:blur(10px);box-sh
 .brand .logo{width:38px;height:38px;flex:none}
 .brand b{font-family:var(--font-d);font-size:20px;letter-spacing:.01em;line-height:1}
 .brand span{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-top:3px}
+.brand-logo{height:48px;width:auto;display:block}
+.foot-brand .brand-logo{height:56px}
+#intro .intro-logo{width:min(78vw,420px);height:auto;display:block;margin:0 auto}
+.form-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:12px;max-width:840px;margin:30px auto 0;overflow:hidden}
+.form-card iframe{width:100%;min-height:1180px;border:0;border-radius:10px;display:block;background:#fff}
+.form-note{max-width:840px;margin:14px auto 0;text-align:center;font-size:14px;color:#cdd8e2}
 .nav-links{display:flex;align-items:center;gap:28px}
 .nav-links a.lnk{color:#e6ecf1;font-weight:600;font-size:15px;position:relative}
 .nav-links a.lnk:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--brass);transition:width .25s}
 .nav-links a.lnk:hover:after{width:100%}
-.nav-call{display:inline-flex;align-items:center;gap:8px;background:var(--brass);color:#22160a;font-weight:700;padding:10px 18px;border-radius:999px;font-size:15px;min-height:44px}
+.nav-call{display:inline-flex;align-items:center;gap:8px;background:var(--brass);color:#ffffff;font-weight:700;padding:10px 18px;border-radius:999px;font-size:15px;min-height:44px}
 .nav-call svg{width:17px;height:17px}
 .nav-call:hover{background:var(--brass-dk)}
 .burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:10px}
@@ -89,12 +95,12 @@ header.nav.solid{background:rgba(14,34,51,.94);backdrop-filter:blur(10px);box-sh
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;background:var(--navy);overflow:hidden}
 .hero-slides{position:absolute;inset:0;z-index:0}
-.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s ease;filter:saturate(.82) contrast(1.05)}
+.hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.5s ease;filter:saturate(.96) contrast(1.02)}
 .hero-slide.active{opacity:1}
-.hero-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(9,24,37,.62) 0%,rgba(9,24,37,.5) 40%,rgba(9,24,37,.82) 100%)}
+.hero-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(9,24,37,.28) 0%,rgba(9,24,37,.18) 45%,rgba(9,24,37,.55) 100%)}
 .hero-in{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:60px}
-.hero .eyebrow{color:#f0c079}
-.hero h1{color:#fff;font-size:clamp(2.35rem,6.4vw,4.5rem);margin:16px 0 18px;letter-spacing:-.01em;max-width:16ch}
+.hero .eyebrow{color:#cfe0f5;text-shadow:0 1px 12px rgba(9,24,37,.6)}
+.hero h1{color:#fff;font-size:clamp(2.6rem,7vw,5rem);margin:14px 0 26px;letter-spacing:-.015em;max-width:14ch;text-shadow:0 2px 30px rgba(9,24,37,.5)}
 .hero p.lead{color:#dbe4ec;font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:52ch;margin-bottom:30px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
 .hero-badge{margin-top:26px;display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.1);backdrop-filter:blur(9px);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 18px;color:#fff}
@@ -106,7 +112,7 @@ header.nav.solid{background:rgba(14,34,51,.94);backdrop-filter:blur(10px);box-sh
 .trust{background:var(--ink);color:#e9eef2}
 .trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding:34px 22px}
 .trust .t{display:flex;gap:14px;align-items:flex-start}
-.trust .icon-badge{background:rgba(210,148,65,.18);color:var(--brass)}
+.trust .icon-badge{background:rgba(31,111,224,.18);color:var(--brass)}
 .trust h4{color:#fff;font-size:17px;margin-bottom:2px}
 .trust p{color:#aebcc7;font-size:14.5px;line-height:1.45}
 
@@ -132,7 +138,7 @@ header.nav.solid{background:rgba(14,34,51,.94);backdrop-filter:blur(10px);box-sh
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .about-media{position:relative}
 .about-media img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);filter:saturate(.82) contrast(1.05);box-shadow:var(--shadow)}
-.about-tag{position:absolute;left:-14px;bottom:22px;background:var(--brass);color:#22160a;font-weight:700;padding:12px 18px;border-radius:12px;font-size:14px;box-shadow:var(--shadow);max-width:200px;line-height:1.3}
+.about-tag{position:absolute;left:-14px;bottom:22px;background:var(--brass);color:#ffffff;font-weight:700;padding:12px 18px;border-radius:12px;font-size:14px;box-shadow:var(--shadow);max-width:200px;line-height:1.3}
 .checklist{list-style:none;margin-top:22px;display:grid;gap:12px}
 .checklist li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--ink)}
 .checklist svg{width:22px;height:22px;color:var(--brass-dk);flex:none;margin-top:1px}
@@ -141,11 +147,11 @@ header.nav.solid{background:rgba(14,34,51,.94);backdrop-filter:blur(10px);box-sh
 /* crew */
 .grid-crew{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .crew-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;text-align:center;box-shadow:0 10px 30px -24px rgba(14,34,51,.5)}
-.avatar{width:78px;height:78px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:var(--navy);color:var(--brass);font-family:var(--font-d);font-size:26px;font-weight:700;border:3px solid var(--brass);box-shadow:0 0 0 6px rgba(210,148,65,.1)}
+.avatar{width:78px;height:78px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:var(--navy);color:var(--brass);font-family:var(--font-d);font-size:26px;font-weight:700;border:3px solid var(--brass);box-shadow:0 0 0 6px rgba(31,111,224,.1)}
 .crew-card h3{font-size:20px}
 .crew-card .role{color:var(--brass-dk);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:4px 0 10px}
 .crew-card p{color:var(--muted);font-size:14.5px}
-.badge-note{display:inline-block;background:rgba(210,148,65,.16);color:var(--brass-dk);font-weight:700;font-size:12px;letter-spacing:.05em;padding:6px 13px;border-radius:999px;margin-top:14px}
+.badge-note{display:inline-block;background:rgba(31,111,224,.16);color:var(--brass-dk);font-weight:700;font-size:12px;letter-spacing:.05em;padding:6px 13px;border-radius:999px;margin-top:14px}
 
 /* reviews */
 .rev-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
@@ -171,13 +177,13 @@ header.nav.solid{background:rgba(14,34,51,.94);backdrop-filter:blur(10px);box-sh
 .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
 .info-row{display:flex;gap:15px;align-items:flex-start;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.12)}
 .info-row:last-of-type{border-bottom:0}
-.info-row .icon-badge{background:rgba(210,148,65,.2);color:var(--brass)}
+.info-row .icon-badge{background:rgba(31,111,224,.2);color:var(--brass)}
 .info-row b{color:#fff;font-size:15px;display:block}
 .info-row a,.info-row span{color:#c2d0db;font-size:15.5px}
 .info-row a:hover{color:var(--brass)}
 .socials{display:flex;gap:12px;margin-top:22px}
 .socials a{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.09);color:#fff;border:1px solid rgba(255,255,255,.15);transition:.2s}
-.socials a:hover{background:var(--brass);color:#22160a;transform:translateY(-3px)}
+.socials a:hover{background:var(--brass);color:#ffffff;transform:translateY(-3px)}
 .socials svg{width:21px;height:21px}
 .contact-cta{background:var(--navy-2);border:1px solid rgba(255,255,255,.13);border-radius:18px;padding:34px;text-align:center}
 .contact-cta h3{color:#fff;font-size:22px;margin-bottom:8px}
@@ -201,7 +207,7 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
 .foot-col a:hover{color:var(--brass)}
 .foot-social{display:flex;gap:11px;margin-top:8px}
 .foot-social a{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.07);color:#fff;transition:.2s}
-.foot-social a:hover{background:var(--brass);color:#22160a}
+.foot-social a:hover{background:var(--brass);color:#ffffff}
 .foot-social svg{width:19px;height:19px}
 .foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:13.5px;color:#8798a5}
 .foot-bottom a{color:#8798a5}.foot-bottom a:hover{color:var(--brass)}
@@ -245,9 +251,7 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
 <!-- opening animation -->
 <div id="intro" aria-hidden="true">
   <div class="intro-mark">
-    <div class="m">Blakes Boat Works</div>
-    <div class="s">Christchurch Marine</div>
-    <div class="intro-line"></div>
+    <img class="intro-logo" src="img/logo-white.png" alt="Blake's Boat Works" width="1539" height="616">
   </div>
 </div>
 
@@ -255,14 +259,14 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a href="#top" class="brand" aria-label="Blakes Boat Works home">
-      <svg class="logo" viewBox="0 0 100 100" fill="none" aria-hidden="true"><rect width="100" height="100" rx="20" fill="#14324a"/><path d="M20 62 h60 l-10 16 a30 30 0 0 1-40 0z" fill="#d29441"/><rect x="47" y="16" width="6" height="42" fill="#d29441"/><path d="M53 20 q26 8 0 26z" fill="#f2f0ea"/></svg>
-      <span class="bt"><b>Blakes Boat Works</b><span>Christchurch Marine</span></span>
+      <img class="brand-logo" src="img/logo-white.png" alt="Blake's Boat Works" width="1539" height="616">
     </a>
     <nav class="nav-links">
       <a class="lnk" href="#services">Services</a>
       <a class="lnk" href="#about">About</a>
       <a class="lnk" href="#crew">The Yard</a>
       <a class="lnk" href="#reviews">Reviews</a>
+      <a class="lnk" href="#enquiry">Enquiry</a>
       <a class="lnk" href="#contact">Contact</a>
       <a class="nav-call" href="tel:02102986542"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Call Blake</span></a>
     </nav>
@@ -277,6 +281,7 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
   <a href="#about">About</a>
   <a href="#crew">The Yard</a>
   <a href="#reviews">Reviews</a>
+  <a href="#enquiry">Enquiry</a>
   <a href="#contact">Contact</a>
   <a class="btn btn-primary" href="tel:02102986542"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call 021 0298 6542</a>
 </nav>
@@ -284,15 +289,14 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
 <!-- HERO -->
 <section class="hero" id="top">
   <div class="hero-slides" id="heroSlides" aria-hidden="true">
-    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1541777594744-addc2de9d110?auto=format&fit=crop&w=1900&q=72')"></div>
+    <div class="hero-slide active" style="background-image:url('img/boat.jpg')"></div>
     <div class="hero-slide" data-src="https://images.unsplash.com/photo-1523836836112-c127bab42626?auto=format&fit=crop&w=1900&q=72"></div>
     <div class="hero-slide" data-src="https://images.unsplash.com/photo-1520255870062-bd79d3865de7?auto=format&fit=crop&w=1900&q=72"></div>
   </div>
   <div class="hero-scrim"></div>
   <div class="wrap hero-in">
-    <div class="eyebrow">Christchurch &amp; Canterbury · Boat servicing &amp; repairs</div>
-    <h1>Keeping Canterbury boats running right — season after season.</h1>
-    <p class="lead">Engine and outboard servicing, fibreglass and hull repairs, antifoul and haul-out for trailer boats, launches and runabouts. Straight talk, honest quotes, and your boat ready when the weather turns.</p>
+    <div class="eyebrow">Christchurch &amp; Canterbury</div>
+    <h1>Boats, kept running right.</h1>
     <div class="hero-cta">
       <a class="btn btn-primary" href="tel:02102986542"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call for a quote</a>
       <a class="btn btn-ghost" href="#services">See what we do</a>
@@ -375,7 +379,7 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
       <a class="btn btn-dark" href="#contact" style="margin-top:26px">Talk to Blake</a>
     </div>
     <div class="about-media reveal">
-      <img loading="lazy" src="https://images.unsplash.com/photo-1503200653465-b0a95c5c9816?auto=format&fit=crop&w=900&q=66" alt="Boats moored at a Canterbury marina" width="900" height="675">
+      <img loading="lazy" src="img/boat.jpg" alt="A boat detailed and serviced by Blake's Boat Works" width="900" height="675">
       <div class="about-tag">Trailer boats, launches &amp; runabouts welcome</div>
     </div>
   </div>
@@ -460,7 +464,7 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
 <section class="sec bg-navy" id="contact">
   <div class="wrap contact-grid">
     <div class="reveal">
-      <div class="eyebrow" style="color:#f0c079">Get in touch</div>
+      <div class="eyebrow" style="color:#9cc2ff">Get in touch</div>
       <h2 style="font-size:clamp(1.9rem,4.2vw,2.7rem);margin:12px 0 20px">Give Blake a call about your boat.</h2>
       <div class="info-row">
         <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
@@ -493,6 +497,20 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
   </div>
 </section>
 
+<!-- ENQUIRY FORM -->
+<section class="sec bg-bone" id="enquiry">
+  <div class="wrap">
+    <div class="head reveal" style="text-align:center;max-width:640px;margin:0 auto">
+      <div class="eyebrow">Send an enquiry</div>
+      <h2>Tell Blake about your boat</h2>
+      <p>Fill in a few quick details and Blake will get back to you with a straight answer and a fair price. Prefer to talk? Call 021 0298 6542.</p>
+    </div>
+    <div class="form-card reveal">
+      <iframe title="Blake's Boat Works enquiry form" src="https://docs.google.com/forms/d/e/1FAIpQLSdL4yyZV5oDu_gPm8KExMMkZX6WL0mwCwnIWY-P9rs_n5W3tw/viewform?embedded=true" loading="lazy">Loading enquiry form…</iframe>
+    </div>
+  </div>
+</section>
+
 <!-- MAP -->
 <section class="map-sec">
   <div class="map-wrap">
@@ -507,8 +525,7 @@ footer{background:var(--ink);color:#aebcc7;padding:60px 0 28px;margin-top:72px}
     <div class="foot-grid">
       <div class="foot-brand">
         <a href="#top" class="brand">
-          <svg class="logo" viewBox="0 0 100 100" fill="none" aria-hidden="true"><rect width="100" height="100" rx="20" fill="#14324a"/><path d="M20 62 h60 l-10 16 a30 30 0 0 1-40 0z" fill="#d29441"/><rect x="47" y="16" width="6" height="42" fill="#d29441"/><path d="M53 20 q26 8 0 26z" fill="#f2f0ea"/></svg>
-          <span class="bt"><b>Blakes Boat Works</b><span>Christchurch Marine</span></span>
+          <img class="brand-logo" src="img/logo-white.png" alt="Blake's Boat Works" width="1539" height="616">
         </a>
         <p>Boat servicing, repairs, antifoul and detailing for trailer boats, launches and runabouts across Christchurch and Canterbury.</p>
         <div class="foot-social">
